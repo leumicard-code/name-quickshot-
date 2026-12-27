@@ -1,4 +1,6 @@
 # QuickShot Studio
+<img width="1130" height="740" alt="image" src="https://github.com/user-attachments/assets/29bffec7-1690-486e-9708-cc201f968970" />
+
 
 **A lightweight screenshot and annotation studio for Linux, written in pure Rust with GTK 4 and libadwaita.**
 
