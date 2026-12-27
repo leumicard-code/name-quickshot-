@@ -3,19 +3,20 @@
   <id>io.github.leumicard_code.QuickShot</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT</project_license>
-  <name>QuickShot</name>
-  <summary>Fast GTK 4 Screenshot &amp; Annotation Tool for Linux</summary>
+  <name>QuickShot Studio</name>
+  <summary>Modern GTK 4 &amp; libadwaita Screenshot &amp; Annotation Studio</summary>
   <developer id="io.github.leumicard_code">
     <name>Shay Kadosh</name>
   </developer>
   <description>
     <p>
-      QuickShot is a lightweight, native Rust and GTK 4 screenshot capture and instant annotation tool for Linux desktops.
+      QuickShot Studio is a lightweight, native Rust, GTK 4 and libadwaita screenshot capture and instant annotation studio with KDE Spectacle parity for Linux desktops.
     </p>
     <ul>
-      <li>Full-screen and interactive region capture via XDG Desktop Portal with optional 0s / 3s / 5s delay</li>
-      <li>Fast built-in Cairo annotation tools: Arrow, Rectangle, Privacy Blur/Pixelate, and Crop with Undo</li>
-      <li>One-click copy to clipboard (Ctrl+C) and PNG export (Ctrl+S) with full Hebrew keyboard shortcut support</li>
+      <li>All 5 Spectacle capture modes (Full Screen, Current Screen, Rectangular Region, Active Window, Window Under Cursor) with Delay countdown, Cancel, and On Click support</li>
+      <li>Interactive fullscreen region selector overlay with 8 resize handles, drag-move, rule-of-thirds guides, and keyboard nudging/resizing</li>
+      <li>Fast built-in Cairo &amp; PangoCairo annotation studio: Arrow, Rectangle, Freehand Pen, Highlighter, Hebrew RTL Text, Privacy Blur/Pixelate, and Crop with Undo</li>
+      <li>Multi-format export (PNG, JPEG, WebP, BMP, TIFF), Save / Save As SplitButton, Open Containing Folder banner, and 6 Studio Themes</li>
     </ul>
   </description>
   <launchable type="desktop-id">io.github.leumicard_code.QuickShot.desktop</launchable>
@@ -23,6 +24,11 @@
     <binary>quickshot</binary>
   </provides>
   <releases>
+    <release version="2.5.0" date="2026-12-19">
+      <description>
+        <p>QuickShot Studio V2.5.0 introduces a modern libadwaita UI, 6 Studio Themes, all 5 Spectacle capture modes, interactive fullscreen region selector, Hebrew RTL text annotations, multi-format export, and Flatpak sandbox capture support via host spectacle with XDG Desktop Portal fallback.</p>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-11-28">
       <description>
         <p>Initial Flatpak release of QuickShot with XDG Desktop Portal capture, Cairo annotation tools, crop, blur, and clipboard export.</p>

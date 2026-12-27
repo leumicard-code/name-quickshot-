@@ -1,6 +1,6 @@
 id: io.github.leumicard_code.QuickShot
 runtime: org.gnome.Platform
-runtime-version: '48'
+runtime-version: '50'
 sdk: org.gnome.Sdk
 command: quickshot
 finish-args:
@@ -9,17 +9,19 @@ finish-args:
   - --socket=fallback-x11
   - --device=dri
   - --filesystem=home
+  - --talk-name=org.freedesktop.Flatpak
+  - --talk-name=org.freedesktop.FileManager1
 modules:
   - name: quickshot
     buildsystem: simple
     build-commands:
       - install -Dm755 target/release/quickshot /app/bin/quickshot
-      - install -Dm644 flatpak/io.github.leumicard_code.QuickShot.desktop /app/share/applications/io.github.leumicard_code.QuickShot.desktop
-      - install -Dm644 flatpak/io.github.leumicard_code.QuickShot.svg /app/share/icons/hicolor/scalable/apps/io.github.leumicard_code.QuickShot.svg
-      - install -Dm644 flatpak/io.github.leumicard_code.QuickShot.metainfo.xml /app/share/metainfo/io.github.leumicard_code.QuickShot.metainfo.xml
+      - install -Dm644 io.github.leumicard_code.QuickShot.desktop /app/share/applications/io.github.leumicard_code.QuickShot.desktop
+      - install -Dm644 io.github.leumicard_code.QuickShot.svg /app/share/icons/hicolor/scalable/apps/io.github.leumicard_code.QuickShot.svg
+      - install -Dm644 io.github.leumicard_code.QuickShot.metainfo.xml /app/share/metainfo/io.github.leumicard_code.QuickShot.metainfo.xml
     sources:
       - type: dir
-        path: ..
+        path: .
         skip:
           - target/debug
           - target/generate-rpm
